@@ -122,10 +122,6 @@ This project is open for learning and experimentation.
 ---
 
 ## 🤝 Connect
-
-If you want to build more advanced GSAP-powered React projects, feel free to explore and customize this repository.
-
-"message":"update README with GSAP React project overview","owner":"rokadeaachal87-cmyk","path":"README.md","repo":"React-projects","sha":"d937833bd5b8c9cfc5978ab9f0fcfd68d4d8b42c"} 体验金 to=functions.create_or_update_file  <>
-=======
-# 36studios
+GitHub: @rokadeaachal87-cmyk
+Linkdin: https://www.linkedin.com/in/aachal-rokade-98b497429/ 
 >>>>>>> fb23729adde911abe33c312e42b0b470a93b22d1
